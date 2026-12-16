@@ -8,12 +8,11 @@ Me chamo André de Oliveira, tenho 20 anos e sou natural do Goiânia-GO. Atualme
 
 ### 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
+align="left" 
     alt="Python" 
     title="Python"
     width="30px" 
-    style="padding-right: 10px;" 
+    style="padding-right: 5px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 <img 
@@ -22,7 +21,7 @@ Me chamo André de Oliveira, tenho 20 anos e sou natural do Goiânia-GO. Atualme
     title="Django"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
 />
 <img 
     align="left" 

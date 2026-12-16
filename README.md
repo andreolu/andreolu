@@ -8,7 +8,8 @@ Me chamo André de Oliveira, tenho 20 anos e sou natural do Goiânia-GO. Atualme
 
 ### 🤖 Linguagens e Tecnologias
 
-align="left" 
+<img
+    align="left" 
     alt="Python" 
     title="Python"
     width="30px" 
